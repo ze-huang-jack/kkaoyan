@@ -53,4 +53,7 @@ and supremely happy with Him forever.
 
 
 1. 我又转念：见日光之下，快跑的未必能赢，力战的未必得胜，智慧的未必得粮食，明哲的未必得资财，灵巧的未必得喜悦；所临到众人的是在乎当时的机会。——传道书 9:11
-2. 
+
+
+
+Do the Next Right Thing, and Leave the Rest to the GOD.
